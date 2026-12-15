@@ -7,3 +7,6 @@
 - Approved Phases 1–3 retained.
 ## Acceptance
 Inspect six photos vs. actual assets, modal keyboard navigation and close, review controls, rating qualification, address, phone, directions, optional map, mobile stacking and footer links. Ensure no commerce or invented details.
+
+## Review design feedback
+Replaced the original carousel with the user-supplied testimonials-6 interaction: three vertical looping columns on desktop, two on tablet, one on mobile, staggered speed/direction, gradient masks, hover pause and a Pause & read all control. Reusable UI primitives are in src/components/ui (testimonials-6, infinite-slider, avatar), consistent with shadcn-style source organization. Existing Vite/TypeScript/Tailwind configuration retained; no CLI initialization or new dependencies. Only three supplied UNIKO excerpts are used; repeated visuals are labeled, clone text hidden from assistive technology, initials instead of fictitious profile pictures.

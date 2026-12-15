@@ -1,0 +1,27 @@
+/* UNIKO adaptation of the supplied vertical testimonial wall. */
+.uniko-testimonials{background:#f9da73;color:#222b33;padding:clamp(74px,8vw,124px) max(4.5%,calc((100vw - 1320px)/2));overflow:hidden}
+.testimonial-heading{text-align:center;max-width:960px;margin:0 auto 30px}
+.testimonial-heading h2{font-size:clamp(48px,6.8vw,103px);font-weight:800;letter-spacing:-.085em;line-height:.95;color:#222b33}
+.testimonial-heading h2 em{color:#14675b;font-style:normal}.testimonial-heading>p{font-size:17px;line-height:1.65;color:#495344;max-width:550px;margin:21px auto 0}
+.testimonial-rating{display:inline-flex;align-items:center;gap:16px;padding:13px 19px;background:#14675b;color:#fff9ea;border-radius:20px;margin-top:27px;text-align:left;box-shadow:0 5px 0 #245a4a27}
+.testimonial-rating-number{font-weight:800;font-size:39px;line-height:1;letter-spacing:-.07em}.testimonial-rating-number span{font-size:15px;color:#b9d5c2;letter-spacing:0}
+.testimonial-rating-stars{display:flex;gap:3px;color:#f9da73}.testimonial-rating strong{display:block;font-size:10px;letter-spacing:.035em;margin-top:4px}.testimonial-rating a{border-left:1px solid #fff9ea55;padding-left:15px;display:flex;gap:5px;align-items:center;font-size:11px;font-weight:800;white-space:nowrap}
+.testimonial-mask{max-width:1120px;margin:0 auto;overflow:hidden;height:clamp(390px,45vw,565px);mask-image:linear-gradient(to bottom,transparent 0%,black 13%,black 87%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 13%,black 87%,transparent 100%)}
+.testimonial-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;height:100%;align-items:start}
+.vertical-review-slider{min-width:0;height:100%;overflow:hidden}.vertical-review-track{display:flex;flex-direction:column;animation:testimonial-travel var(--slider-duration) linear infinite;animation-direction:var(--slider-direction);will-change:transform}
+.vertical-review-group{display:flex;flex-direction:column;gap:16px;padding-bottom:16px;flex-shrink:0}
+@keyframes testimonial-travel{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.vertical-review-slider:hover .vertical-review-track,.vertical-review-slider:focus-within .vertical-review-track{animation-play-state:paused}
+.uniko-testimonial-card{box-sizing:border-box;min-height:195px;margin:0;display:flex;flex-direction:column;gap:17px;justify-content:space-between;border-radius:25px;background:#fff9ea;border:1px solid #14675b18;padding:24px;box-shadow:0 8px 14px #354b2510;color:#222b33}
+.review-card-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#14675b}.review-card-stars{display:flex;align-items:center;gap:3px;color:#a85c15}.review-card-meta>svg{color:#14675b77}
+.uniko-testimonial-card blockquote{font-size:17px;font-weight:700;line-height:1.58;letter-spacing:-.02em;margin:0}
+.uniko-testimonial-card figcaption{display:flex;align-items:center;gap:10px}
+.review-avatar{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#d9ebc9;color:#14675b;font-weight:800;font-size:12px;flex:none}
+.uniko-testimonial-card cite{font-style:normal;font-size:13px;font-weight:800;color:#14675b}
+.uniko-testimonial-card figcaption small{font-size:10px;margin:2px 0 0;color:#68736a;line-height:1.3}
+.testimonial-bottom{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:12px auto 0;gap:15px;}
+.testimonial-bottom small{font-size:11px;margin:0;color:#5d5e41}.testimonial-pause{display:flex;align-items:center;gap:7px;flex-shrink:0;white-space:nowrap;border:1px solid #14675b65;border-radius:40px;background:#fff9ea;color:#14675b;padding:9px 13px;font-size:11px;font-weight:800;cursor:pointer}
+.testimonial-static-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1120px;margin:40px auto;gap:19px}
+@media(max-width:999px){.testimonial-columns{grid-template-columns:repeat(2,minmax(0,1fr))}.testimonial-column.column-2{display:none}.testimonial-static-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.uniko-testimonials{padding:65px 5%}.testimonial-heading h2{font-size:clamp(45px,11vw,64px)}.testimonial-heading>p{font-size:15px}.testimonial-rating{gap:10px;padding:12px 14px}.testimonial-rating-number{font-size:30px}.testimonial-rating-number span{font-size:12px}.testimonial-rating a{font-size:9px;padding-left:9px}.testimonial-rating-stars svg{width:13px;height:13px}.testimonial-rating strong{font-size:9px}.testimonial-columns{grid-template-columns:minmax(0,1fr)}.testimonial-column.column-1,.testimonial-column.column-2{display:none}.testimonial-mask{height:445px}.uniko-testimonial-card{min-height:186px;padding:22px}.testimonial-static-grid{grid-template-columns:1fr;margin:27px auto}.testimonial-bottom{align-items:start;flex-direction:column;gap:11px}.testimonial-bottom small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.vertical-review-track{animation:none!important}}
