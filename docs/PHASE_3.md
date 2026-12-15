@@ -10,3 +10,6 @@ Check motion and claw alignment on desktop/mobile, move/aim/grab, wrong position
 
 ## Validation
 TypeScript and Vite production build passed. Six deterministic game tests cover limits, exact targets, closest available target, duplicates, empty aim, and full collection. Visual interaction QA pending in the user's running browser (local preview access remains unavailable).
+
+## Mobile play feedback
+Essential aim slider, movement buttons, grab, result and reset are now visually grouped inside the machine stage on mobile. Cabinet height responds to the available viewport. Desktop retains side-by-side controls. The duplicate responsive renderings use distinct slider IDs, share the same state and only the visible set is keyboard-accessible. Score and collection stay below the machine.

@@ -32,3 +32,25 @@
 @media(max-width:899px){.arcade-experience{grid-template-columns:1fr;gap:17px;padding:75px 5%}.arcade-copy{display:contents}.arcade-copy>.experience-kicker{order:1;margin-bottom:0}.arcade-copy>h2{order:2;max-width:620px;font-size:clamp(50px,11vw,86px)}.arcade-copy>p{order:3;margin:3px 0}.arcade-instructions{order:4;margin-bottom:0}.arcade-stage{order:5;width:min(100%,560px);margin:0 auto;min-height:500px;padding:22px 10px 43px}.arcade-cabinet{height:520px;min-height:0;max-width:94%;width:auto}.arcade-panel{order:6;width:min(100%,560px);margin:auto}.arcade-bottom{order:7;margin:5px 0 0}.gift-finder{padding:75px 5%}.gift-finder-top{display:block;margin-bottom:27px}.gift-finder-top h2{font-size:clamp(51px,11vw,86px)}.gift-finder-top>p{margin-top:17px;max-width:510px}.gift-finder-card{grid-template-columns:1fr;gap:20px;min-height:initial}.gift-finder-art{max-width:450px;width:100%;margin:auto}.gift-finder-tabs button{flex:0 0 auto;min-width:145px;padding:14px 13px}.gift-finder-copy h3{font-size:clamp(37px,8vw,60px)}}
 @media(max-width:480px){.arcade-experience,.gift-finder{padding:65px 5%}.experience-kicker{font-size:9px;margin-bottom:16px}.arcade-copy>h2,.gift-finder-top h2{font-size:clamp(45px,11.6vw,64px)}.arcade-copy>p,.gift-finder-top>p{font-size:15px}.arcade-stage{min-height:430px;padding:18px 8px 38px}.arcade-cabinet{height:min(105vw,500px);width:auto;max-width:96%}.arcade-stage-note{top:17px;left:18px;right:18px;font-size:8px}.arcade-status-label{font-size:8px;bottom:10px}.arcade-panel{padding:15px}.arcade-score{gap:8px}.arcade-score strong{font-size:26px}.arcade-score>div>small{font-size:8px;letter-spacing:.04em}.arcade-free{font-size:8px;padding:7px}.arcade-controls{grid-template-columns:46px 1fr 46px;gap:7px}.arcade-controls button{height:48px}.arcade-controls button.arcade-grab{font-size:11px;gap:5px}.arcade-controls button.arcade-grab svg{width:15px}.gift-finder-tabs{gap:7px}.gift-finder-tabs button{min-width:128px;padding:12px;font-size:12px;border-radius:14px}.gift-finder-tabs button svg{width:16px}.gift-finder-card{padding:17px;border-radius:23px}.gift-finder-copy h3{font-size:39px}.gift-finder-copy>p{font-size:15px;margin:14px 0}.gift-art-badge{font-size:11px;width:73px}.gift-finder-cta{font-size:12px;padding:13px 16px}}
 @media(prefers-reduced-motion:reduce){.busy-light{animation:none}}
+
+/* Mobile play mode keeps the complete cabinet and essential controls together.
+   Desktop retains its original side-by-side control panel. */
+.arcade-mobile-controls{display:none}
+@media(max-width:899px){
+ .arcade-desktop-controls{display:none}
+ .arcade-stage{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:0;padding:36px 14px 14px;gap:7px;border-radius:32px;overflow:hidden}
+ .arcade-stage-note{top:13px;left:17px;right:17px;font-size:9px}
+ .arcade-cabinet{height:clamp(230px, min(92vw,calc(100svh - 260px)), 510px);min-height:0;max-width:95%;width:auto;flex:none}
+ .arcade-status-label{position:static;translate:none;align-self:center;font-size:9px;padding:5px 10px;margin:0}
+ .arcade-mobile-controls{display:block;position:relative;z-index:4;width:100%;padding:12px;background:#fff9ea;border:1px solid #14675b24;border-radius:18px;box-shadow:0 4px 12px #4c3e7020;box-sizing:border-box}
+ .arcade-mobile-controls .arcade-aim-label{margin:0 0 4px;font-size:11px}
+ .arcade-mobile-controls input[type=range]{width:100%;height:20px;display:block;accent-color:#14675b;margin:2px 0 9px}
+ .arcade-mobile-controls .arcade-controls{grid-template-columns:46px 1fr 46px;gap:7px}
+ .arcade-mobile-controls .arcade-controls button{height:46px}
+ .arcade-mobile-controls .arcade-controls button.arcade-grab{font-size:11px;gap:5px}
+ .arcade-mobile-controls .arcade-message{color:#14675b;min-height:0;font-size:12px;line-height:1.35;margin:12px 0 6px}
+ .arcade-mobile-controls .arcade-reset{font-size:11px;padding:3px 0}
+ .arcade-panel{padding-bottom:14px}
+ .arcade-panel .arcade-collection{margin-bottom:0}
+}
+@media(max-width:480px){.arcade-stage{padding:32px 10px 10px;gap:5px}.arcade-cabinet{height:clamp(210px,min(86vw,calc(100svh - 270px)),425px)}.arcade-mobile-controls{padding:10px}.arcade-mobile-controls .arcade-controls button{height:44px}.arcade-stage-note{font-size:8px}}
