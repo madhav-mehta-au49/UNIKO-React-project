@@ -1,0 +1,2 @@
+# Agent instructions
+Read docs/PRD.md, DESIGN_SYSTEM.md, ARCHITECTURE.md, SECURITY.md, CODE_STYLE.md, TESTING.md before modifying. Preserve non-commerce scope. Confirm client-facing facts not verified; no fake inventory. Plan before coding, change only relevant files, use agreed libraries and test. Update documents when requirements change. Do not silently substitute static HTML or repeat old pink theme. Keep dependencies pinned; no secrets, no destructive actions. Report blockers and actual verification status. Done means criteria, checks and documentation agree.
