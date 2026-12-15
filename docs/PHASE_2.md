@@ -7,3 +7,6 @@ The five-character promenade includes Teddy and four plush friends against color
 
 ## Acceptance
 All six categories and imagery visible; click opens matching title/details and close works; pointer parallax and hover arrow present on desktop; cards fit mobile. Featured rail scrolls vertically-to-horizontally on large desktop, then releases; five friends accessible by mobile swipe/buttons; responsive layout and no body clipping. Existing video section and Phase 3+ untouched.
+
+## Visual feedback revision
+Welcome to Our World now has a dedicated editorial film stage, real video frame poster, muted in-view playback, manual play/pause and playback progress. The character cards have a dedicated portrait region using fitted SVG quadrant views of original toy artwork and a separate caption panel; the desktop scroll rail and mobile swipe controls are retained.
