@@ -10,3 +10,6 @@ All six categories and imagery visible; click opens matching title/details and c
 
 ## Visual feedback revision
 Welcome to Our World now has a dedicated editorial film stage, real video frame poster, muted in-view playback, manual play/pause and playback progress. The character cards have a dedicated portrait region using fitted SVG quadrant views of original toy artwork and a separate caption panel; the desktop scroll rail and mobile swipe controls are retained.
+
+## Second visual feedback revision
+Removed the standalone generated hero-film presentation from the visible page. Replaced it with an authentic showroom teaser with real store photos, store differentiators, visit links and supplied rating. The original video remains available in assets. User screenshot revealed the character profile cards inherited flex-end justification after switching to grid, compressing the implicit column. Set an explicit minmax(0,1fr) grid column and stretch portrait/footer across its full width.

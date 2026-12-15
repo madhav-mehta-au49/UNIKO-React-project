@@ -27,3 +27,10 @@
 @media(min-width:900px) and (min-height:700px) and (prefers-reduced-motion:no-preference){.crew-redesign .crew-card.crew-profile{width:clamp(310px,29vw,435px);height:clamp(340px,48vh,520px)}.crew-redesign .crew-top h2{font-size:clamp(45px,5.6vw,86px)}}
 @media(max-width:899px){.crew-redesign .crew-card.crew-profile{width:clamp(270px,67vw,420px);height:clamp(380px,77vw,505px)}}
 @media(max-width:490px){.crew-redesign .crew-card.crew-profile{width:74vw;min-width:250px;height:375px;border-radius:23px}.crew-profile-footer{min-height:106px;padding:13px 15px 15px}.crew-profile-footer h3{font-size:36px}.crew-profile-footer p{font-size:11px}.crew-profile-icon{width:34px;height:34px}.crew-profile-icon svg{width:16px}.crew-profile-image{inset:30px 10px 6px}.crew-profile-top{left:14px;right:14px;font-size:9px}}
+/* Correct grid sizing: flex-end from the original card compressed the
+   implicit grid column to its text width. The portrait and footer now
+   each occupy the entire explicit, flexible grid column. */
+.crew-redesign .crew-card.crew-profile{grid-template-columns:minmax(0,1fr);justify-content:stretch;justify-items:stretch;align-content:stretch}
+.crew-profile-portrait,.crew-profile-footer{width:100%;min-width:0;justify-self:stretch;box-sizing:border-box}
+.crew-profile-footer>div:first-child{min-width:0;flex:1}
+.crew-profile-footer h3{overflow-wrap:normal}
